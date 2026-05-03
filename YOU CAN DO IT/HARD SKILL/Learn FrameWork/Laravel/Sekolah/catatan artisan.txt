@@ -1,0 +1,5 @@
+LARAVEL
+
+1. untuk memindahkan dan mengcopy folder img yang ada di folder storage ke folder public bisa menggunakan perintah artisan, seperti: php artisan storage:link
+
+2. orang kaya saja berusaha keras untuk mempertahankan kekayaannya, apakah kamu akan malas seperti ini terus untuk mempertahankan kemiskinanmu

@@ -1,0 +1,16 @@
+TYPE=VIEW
+query=select `zne`.`tb_member`.`id` AS `id`,`zne`.`tb_member`.`nama` AS `nama`,`zne`.`tb_member`.`alamat` AS `alamat`,`zne`.`tb_member`.`jenis_kelamin` AS `jenis_kelamin`,`zne`.`tb_member`.`telp` AS `telp` from `zne`.`tb_member`
+md5=9869b259893e678192845a448858508f
+updatable=1
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=0001693428953349035
+create-version=2
+source=SELECT * FROM tb_member
+client_cs_name=utf8mb4
+connection_cl_name=utf8mb4_unicode_ci
+view_body_utf8=select `zne`.`tb_member`.`id` AS `id`,`zne`.`tb_member`.`nama` AS `nama`,`zne`.`tb_member`.`alamat` AS `alamat`,`zne`.`tb_member`.`jenis_kelamin` AS `jenis_kelamin`,`zne`.`tb_member`.`telp` AS `telp` from `zne`.`tb_member`
+mariadb-version=100427

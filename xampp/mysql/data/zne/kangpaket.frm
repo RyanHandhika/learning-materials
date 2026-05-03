@@ -1,0 +1,16 @@
+TYPE=VIEW
+query=select `zne`.`tb_transaksi`.`id` AS `id`,`zne`.`tb_transaksi`.`id_outlet` AS `id_outlet`,`zne`.`tb_transaksi`.`kode_invoice` AS `kode_invoice`,`zne`.`tb_transaksi`.`id_member` AS `id_member`,`zne`.`tb_transaksi`.`tgl` AS `tgl`,`zne`.`tb_transaksi`.`batas_waktu` AS `batas_waktu`,`zne`.`tb_transaksi`.`tgl_bayar` AS `tgl_bayar`,`zne`.`tb_transaksi`.`biaya_tambahan` AS `biaya_tambahan`,`zne`.`tb_transaksi`.`diskon` AS `diskon`,`zne`.`tb_transaksi`.`pajak` AS `pajak`,`zne`.`tb_transaksi`.`status` AS `status`,`zne`.`tb_transaksi`.`dibayar` AS `dibayar`,`zne`.`tb_transaksi`.`id_user` AS `id_user` from `zne`.`tb_transaksi`
+md5=be2d9956ce56343bebf6d4f03ab0d1ea
+updatable=1
+algorithm=0
+definer_user=root
+definer_host=localhost
+suid=2
+with_check_option=0
+timestamp=0001693444846547386
+create-version=2
+source=SELECT * FROM tb_transaksi
+client_cs_name=utf8mb4
+connection_cl_name=utf8mb4_unicode_ci
+view_body_utf8=select `zne`.`tb_transaksi`.`id` AS `id`,`zne`.`tb_transaksi`.`id_outlet` AS `id_outlet`,`zne`.`tb_transaksi`.`kode_invoice` AS `kode_invoice`,`zne`.`tb_transaksi`.`id_member` AS `id_member`,`zne`.`tb_transaksi`.`tgl` AS `tgl`,`zne`.`tb_transaksi`.`batas_waktu` AS `batas_waktu`,`zne`.`tb_transaksi`.`tgl_bayar` AS `tgl_bayar`,`zne`.`tb_transaksi`.`biaya_tambahan` AS `biaya_tambahan`,`zne`.`tb_transaksi`.`diskon` AS `diskon`,`zne`.`tb_transaksi`.`pajak` AS `pajak`,`zne`.`tb_transaksi`.`status` AS `status`,`zne`.`tb_transaksi`.`dibayar` AS `dibayar`,`zne`.`tb_transaksi`.`id_user` AS `id_user` from `zne`.`tb_transaksi`
+mariadb-version=100427

@@ -1,0 +1,173 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  text-decoration: none;
+  list-style: none;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  box-shadow: 0 4px 20px hsla(207, 24%, 35%, 0.1);
+  background-color: #333333; /* Ganti warna latar belakang header sesuai keinginan */
+  z-index: 1;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+}
+
+.logo a {
+  font-size: 24px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.logo a span {
+  color: #00ffb7; /* Ganti warna teks span sesuai keinginan */
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.menu a {
+  display: block;
+  padding: 7px 15px;
+  font-size: 17px;
+  font-weight: 500;
+  transition: 0.2s all ease-in-out;
+  color: #fff; /* Ganti warna teks menu sesuai keinginan */
+}
+
+.menu:hover a {
+  opacity: 0.7;
+}
+
+.menu a:hover {
+  opacity: 1;
+  color: #00ffb7; /* Ganti warna teks saat hover sesuai keinginan */
+}
+
+.menu-icon {
+  display: none;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+#menu-toggle:checked ~ .menu {
+  transform: scale(1, 1);
+}
+
+@media only screen and (max-width: 950px) {
+  .menu {
+    flex-direction: column;
+    background-color: #333333; /* Ganti warna latar belakang menu sesuai keinginan */
+    align-items: start;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+    transform: scale(1, 0);
+    transform-origin: top;
+    transition: transform 0.3s ease-in-out;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+  }
+
+  .menu a {
+    margin-left: 12px;
+  }
+
+  .menu li {
+    margin-bottom: 10px;
+  }
+
+  .menu-icon {
+    display: block;
+    color: #fff;
+    font-size: 28px;
+    cursor: pointer;
+  }
+}
+
+#special-offers {
+  background-color: #fffbf4;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.offer-item {
+  margin: 20px;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+  background-color: #333333;
+  color: #fff;
+  text-align: center;
+  padding: 10px 0;
+}
+
+#content {
+  background-color: #f5f5f5; /* Sesuaikan dengan warna latar belakang yang Anda inginkan */
+  text-align: center;
+  padding: 20px 0;
+}
+
+h2 {
+  color: #333; /* Sesuaikan dengan warna teks judul yang Anda inginkan */
+}
+
+.food-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+
+.food-item {
+  width: 30%; /* Sesuaikan dengan lebar kartu yang Anda inginkan */
+  margin: 10px;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.food-item img {
+  max-width: 100%;
+}
+
+.price {
+  font-weight: bold;
+  color: #ff5733; /* Sesuaikan dengan warna harga yang Anda inginkan */
+}
+
+.order-button {
+  background-color: #ff5733; /* Sesuaikan dengan warna tombol yang Anda inginkan */
+  color: #fff; /* Sesuaikan dengan warna teks tombol yang Anda inginkan */
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+/* CSS untuk mode seluler */
+@media (max-width: 768px) {
+  .food-item {
+    width: 100%; /* Sesuaikan dengan lebar kartu pada mode seluler */
+  }
+}

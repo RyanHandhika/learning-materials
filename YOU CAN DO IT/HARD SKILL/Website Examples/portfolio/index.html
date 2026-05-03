@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Navigasi -->
+
+    <header>
+        <h1>Muhammad Ryan Handhika Susanto</h1>
+        <p>Web Developer</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#pendidikan">Pendidikan</a></li>
+            <li><a href="#pengalaman">Pengalaman</a></li>
+        </ul>
+    </nav>
+
+    <!-- Navigasi -->
+
+    <!-- Halaman beranda -->
+
+    <section id="beranda">
+        <div class="parallax"></div>
+    </section>
+    <section id="pendidikan">
+        <h2>Riwayat Pendidikan</h2>
+    
+        <div class="education-item">
+            <h3>SD - [Nama Sekolah SD] (Tahun Masuk - Tahun Lulus)</h3>
+            <p>Saya memulai pendidikan formal saya di SD [Nama Sekolah SD] pada tahun [Tahun Masuk]. Di sini, saya memperoleh dasar-dasar pendidikan, seperti membaca, menulis, dan berhitung. Saya menyelesaikan SD pada tahun [Tahun Lulus].</p>
+        </div>
+
+        <div class="education-item">
+            <h3>SMP - [Nama Sekolah SMP] (Tahun Masuk - Tahun Lulus)</h3>
+            <p>Setelah menyelesaikan SD, saya melanjutkan pendidikan di SMP [Nama Sekolah SMP] pada tahun [Tahun Masuk]. Di SMP, saya mulai mendalami mata pelajaran seperti matematika, ilmu pengetahuan alam, dan bahasa Inggris. Saya menyelesaikan SMP pada tahun [Tahun Lulus].</p>
+        </div>
+
+        <div class="education-item">
+            <h3>SMA - [Nama Sekolah SMA] (Tahun Masuk - Tahun Lulus)</h3>
+            <p>Pendidikan lanjutan saya berlangsung di SMA [Nama Sekolah SMA] pada tahun [Tahun Masuk]. Di SMA, saya memilih jurusan [Nama Jurusan], yang memberi saya kesempatan untuk mendalami mata pelajaran yang lebih spesifik dan mempersiapkan diri untuk pendidikan tingkat universitas. Saya menyelesaikan SMA pada tahun [Tahun Lulus].</p>
+        </div>
+
+        <div class="education-item">
+            <h3>SMK - [Nama Sekolah SMK] (Tahun Masuk - Tahun Lulus)</h3>
+            <p>Untuk melengkapi pendidikan saya, saya juga mengikuti pendidikan di SMK [Nama Sekolah SMK] pada tahun [Tahun Masuk]. Di SMK, saya memilih jurusan [Nama Jurusan], di mana saya memperoleh keterampilan praktis dalam [Penjelasan Keterampilan Praktis], yang telah mempersiapkan saya untuk dunia kerja. Saya menyelesaikan SMK pada tahun [Tahun Lulus].</p>
+        </div>
+    </section>
+    <section id="pengalaman">
+        <div class="project-card">
+            <img src="project-image.jpg" alt="Project Image">
+            <h2>Project Title</h2>
+            <p>Description of your project goes here. You can provide details about the technologies used, your role, and any other relevant information about the project.</p>
+            <a href="project-details.html">Learn More</a>
+        </div>
+        <div class="project-card">
+            <img src="project-image.jpg" alt="Project Image">
+            <h2>Project Title</h2>
+            <p>Description of your project goes here. You can provide details about the technologies used, your role, and any other relevant information about the project.</p>
+            <a href="project-details.html">Learn More</a>
+        </div>
+        <div class="project-card">
+            <img src="project-image.jpg" alt="Project Image">
+            <h2>Project Title</h2>
+            <p>Description of your project goes here. You can provide details about the technologies used, your role, and any other relevant information about the project.</p>
+            <a href="project-details.html">Learn More</a>
+        </div>
+    </section>     
+    <div class="formbold-main-wrapper">
+        <div class="w-full">
+            <div class="formbold-form-wrapper">
+            <div class="formbold-form-header">
+                <h3>Let's chat? - Online</h3>
+            </div>
+        <form action="https://formbold.com/s/FORM_ID" method="POST" class="formbold-chatbox-form">
+              <div class="formbold-mb-5">
+                <label for="name" class="formbold-form-label"> Your Name </label>
+                <input
+                type="text"
+                  name="name"
+                  id="name"
+                  placeholder="Your Name"
+                  class="formbold-form-input"
+                />
+              </div>
+      
+              <div class="formbold-mb-5">
+                <label for="email" class="formbold-form-label"> Email Address </label>
+                <input
+                  type="email"
+                  name="email"
+                  id="email"
+                  placeholder="example@domain.com"
+                  class="formbold-form-input"
+                  />
+                </div>
+                
+                <div class="formbold-mb-5">
+                    <label for="message" class="formbold-form-label"> Message </label>
+                    <textarea
+                    rows="6"
+                    name="message"
+                    id="message"
+                    placeholder="Explain you queries"
+                    class="formbold-form-input"
+                    ></textarea>
+                </div>
+                
+                <div>
+                    <button class="formbold-btn w-full">Submit</button>
+                </div>
+            </form>
+        </div>
+        <div class="formbold-action-buttons">
+            <button class="formbold-action-btn" onclick="chatboxToogleHandler()">
+                <span class="formbold-cross-icon">
+                    <svg
+                    width="17"
+                    height="17"
+                    viewBox="0 0 17 17"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    >
+                    <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M0.474874 0.474874C1.10804 -0.158291 2.1346 -0.158291 2.76777 0.474874L16.5251 14.2322C17.1583 14.8654 17.1583 15.892 16.5251 16.5251C15.892 17.1583 14.8654 17.1583 14.2322 16.5251L0.474874 2.76777C-0.158291 2.1346 -0.158291 1.10804 0.474874 0.474874Z"
+                    fill="white"
+                    />
+                    <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M0.474874 16.5251C-0.158291 15.892 -0.158291 14.8654 0.474874 14.2322L14.2322 0.474874C14.8654 -0.158292 15.892 -0.158291 16.5251 0.474874C17.1583 1.10804 17.1583 2.1346 16.5251 2.76777L2.76777 16.5251C2.1346 17.1583 1.10804 17.1583 0.474874 16.5251Z"
+                    fill="white"
+                  />
+                </svg>
+              </span>
+              <span class="formbold-chat-icon">
+                  <svg
+                  width="28"
+                  height="28"
+                  viewBox="0 0 28 28"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  >
+                  <path
+                    d="M19.8333 14.0002V3.50016C19.8333 3.19074 19.7103 2.894 19.4915 2.6752C19.2728 2.45641 18.976 2.3335 18.6666 2.3335H3.49992C3.1905 2.3335 2.89375 2.45641 2.67496 2.6752C2.45617 2.894 2.33325 3.19074 2.33325 3.50016V19.8335L6.99992 15.1668H18.6666C18.976 15.1668 19.2728 15.0439 19.4915 14.8251C19.7103 14.6063 19.8333 14.3096 19.8333 14.0002ZM24.4999 7.00016H22.1666V17.5002H6.99992V19.8335C6.99992 20.1429 7.12284 20.4397 7.34163 20.6585C7.56042 20.8772 7.85717 21.0002 8.16659 21.0002H20.9999L25.6666 25.6668V8.16683C25.6666 7.85741 25.5437 7.56066 25.3249 7.34187C25.1061 7.12308 24.8093 7.00016 24.4999 7.00016Z"
+                    fill="white"
+                    />
+                </svg>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Halaman beranda -->
+
+        <!-- Halaman Pendidikan -->
+
+
+
+        <!-- Halaman Pendidikan -->
+
+    </div>    
+    <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+.kegiatan {
+    margin: 30px;
+    text-align: center;
+}
+
+.kegiatan a {
+    text-decoration: none;
+    color: #777;
+}
+
+.kegiatan a i {
+    font-size: 10rem;
+}
+
+.kegiatan a p {
+    background: #7B7B7B;
+    color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+}

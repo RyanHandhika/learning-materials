@@ -1,0 +1,51 @@
+1. Belajar AWS (Amazon Web Services)
+	- https://docs.aws.amazon.com/general/latest/gr/glos-chap.html
+	- https://d0.awsstatic.com/whitepapers/aws-overview.pdf
+	- https://aws.amazon.com/getting-started/fundamentals-overview/
+	- https://aws.amazon.com/id/what-is-cloud-computing/
+	- https://aws.amazon.com/id/types-of-cloud-computing/
+	- https://aws.amazon.com/id/what-is-aws/
+	- https://www.cisco.com/c/en/us/solutions/data-center-virtualization/what-is-a-data-center.html
+	- https://www.newyorker.com/books/page-turner/how-the-metaphor-of-the-cloud-changed-our-attitude-toward-the-internet
+	- https://www.aws.training/Details/eLearning?id=60697
+
+2. Belajar JavaScript
+	- https://id.indeed.com/career/front-end-developer/salaries?from=top_sb
+	- https://id.indeed.com/career/back-end-developer/salaries?from=top_sb
+	- https://michaelsoolee.com/npm-package-tilde-caret/
+	- https://stackoverflow.com/questions/tagged/javascript
+	- https://youtu.be/Uwvl-X8wiYc
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript
+	- https://javascript.info/intro
+	- https://nodejs.dev/en/learn/
+	- https://nodejs.dev/en/learn/differences-between-nodejs-and-the-browser/
+
+3. link terbaru javascript
+	- https://youtu.be/t3xYf5KpIfs (tentang Variabel,operator,dll)
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_Types
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
+	- https://javascript.info/
+	- https://www.petanikode.com/javascript-dasar/
+	- https://webdesign.tutsplus.com/courses/javascript-for-web-designers/lessons/working-with-javascript
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+	- https://youtu.be/AL9ipPNzSOE
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/Date
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/Object
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/Array
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String
+	- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/Number
+	- https://youtu.be/Z5I46E3-QMU
+	- https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS
+	- https://betterprogramming.pub/object-oriented-programming-in-javascript-b3bda28d3e81
+
+4. token postmant
+	- https://app.getpostman.com/join-team?invite_code=b6619be05b8e22d84db799168ba56a7b
+
+5. website box-shadow
+	- https://getcssscan.com/css-box-shadow-examples

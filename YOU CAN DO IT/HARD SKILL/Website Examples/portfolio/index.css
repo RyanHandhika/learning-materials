@@ -1,0 +1,355 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, h1, p {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    line-height: 1.6;
+}
+
+header {
+  position: relative; /* Membuat elemen ini berada dalam alur dokumen dan tidak menutupi navbar */
+  z-index: 1; /* Mengatur z-index lebih tinggi agar elemen ini muncul di atas navbar */
+  transition: background-color 0.5s; /* Transisi warna latar belakang header */
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  background-color: #333; /* Atur warna latar belakang sesuai kebutuhan */
+}
+
+nav {
+    position: fixed; /* Membuat navbar tetap di atas layar saat digulir */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1e1e1e;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center; /* Posisi link di tengah */
+}
+
+nav li {
+    margin: 0 20px; /* Jarak antara setiap item di navbar */
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff; /* Warna teks link */
+    font-weight: bold;
+    font-size: 18px; /* Ukuran font */
+    transition: color 0.3s; /* Transisi warna teks saat dihover */
+    position: relative; /* Untuk efek animasi bawah */
+}
+
+nav a::before {
+    content: '';
+    position: absolute;
+    bottom: -4px; /* Jarak garis bawah dari teks */
+    left: 0;
+    right: 0;
+    height: 2px; /* Ketebalan garis bawah */
+    background-color: #ff9800; /* Warna garis bawah saat dihover */
+    transform: scaleX(0); /* Efek garis bawah awalnya tidak terlihat */
+    transform-origin: center;
+    transition: transform 0.3s; /* Animasi garis bawah saat dihover */
+}
+
+nav a:hover {
+    color: #ff9800; /* Warna teks saat dihover */
+}
+
+nav a:hover::before {
+    transform: scaleX(1); /* Memperluas garis bawah saat dihover */
+}
+
+section {
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Hover state untuk tombol */
+button:hover {
+    background-color: orange;
+}
+
+/* Gaya untuk efek paralaks */
+.parallax {
+    background-image: url('img/background.jpg');
+    background-attachment: fixed; /* Efek paralaks */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px; /* Sesuaikan tinggi dengan gambar Anda */
+}
+
+  .formbold-mb-5 {
+    margin-bottom: 20px;
+  }
+
+  .formbold-pt-3 {
+    padding-top: 12px;
+  }
+
+   .formbold-main-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+  } 
+  
+  @keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.formbold-form-wrapper {
+  margin-top: 100vh;
+  position: fixed;
+  bottom: 50px;
+  left: 50%;
+  transform: translateX(-50%);  
+  width: auto;
+  margin: 0 auto;
+  max-width: 550px;
+  width: 100%;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  display: none;
+}
+
+.formbold-form-wrapper.active {
+    display: block;
+}
+
+  .formbold-form-label {
+    display: block;
+    font-weight: 500;
+    font-size: 16px;
+    color: #07074d;
+    margin-bottom: 12px;
+  }
+
+  .formbold-form-label-2 {
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .formbold-form-input {
+    width: 100%;
+    padding: 12px 24px;
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+    background: white;
+    font-weight: 500;
+    font-size: 16px;
+    color: #6b7280;
+    outline: none;
+    resize: none;
+  }
+
+  .formbold-form-input:focus {
+    border-color: #6a64f1;
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.05);
+  }
+
+  .formbold-btn {
+    text-align: center;
+    font-size: 16px;
+    border-radius: 6px;
+    padding: 14px 32px;
+    border: none;
+    font-weight: 600;
+    background-color: #6a64f1;
+    color: white;
+    cursor: pointer;
+  }
+
+  .formbold-btn:hover {
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.05);
+  }
+
+  .formbold--mx-3 {
+    margin-left: -12px;
+    margin-right: -12px;
+  }
+
+  .formbold-px-3 {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .flex {
+    display: flex;
+  }
+
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
+
+  .w-full {
+    width: 100%;
+  }
+
+  .formbold-form-header {
+    background: #6a64f1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 36px;
+    border-radius: 8px 8px 0px 0px;
+  }
+
+  .formbold-form-header h3 {
+    font-weight: 700;
+    font-size: 20px;
+    color: white;
+  }
+
+  .formbold-form-header button {
+    color: white;
+    background: transparent;
+    border: none;
+  }
+
+  .formbold-chatbox-form {
+    padding: 32px 36px;
+  }
+
+  .formbold-action-buttons {
+    max-width: 550px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-top: 48px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;  
+    width: auto; 
+    height: auto;
+  }
+
+  .formbold-action-btn {
+    width: 70px;
+    height: 70px;
+    background: #6a64f1;
+    color: white;
+    border-radius: 50%;
+    margin-left: 20px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .formbold-action-btn .formbold-cross-icon {
+    display: none;
+  }
+
+  .formbold-action-btn.active .formbold-cross-icon {
+    display: block;
+  }
+
+  .formbold-action-btn.active .formbold-chat-icon {
+    display: none;
+  }
+  @media (min-width: 540px) {
+    .sm\:w-half {
+      width: 50%;
+    }
+  }
+
+  .project-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    margin: 20px;
+}
+
+.project-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.project-card h2 {
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+.project-card p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.project-card a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #6a64f1;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.project-card a:hover {
+    background-color: #555;
+}
+
+.education-item {
+  background-color: #fff;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+.education-item h3 {
+  color: #333;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.education-item p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h2 {
+  color: #333;
+  font-size: 24px;
+  margin-bottom: 20px;
+}

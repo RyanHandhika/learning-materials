@@ -1,0 +1,66 @@
+/* CSS untuk navbar */
+.navbar {
+    background-color: #ff5733; /* Sesuaikan dengan warna latar belakang yang Anda inginkan */
+    color: #fff; /* Sesuaikan dengan warna teks yang Anda inginkan */
+    padding: 10px 0;
+  }
+  
+  .container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .navbar img {
+    max-width: 50px;
+  }
+  
+  /* CSS untuk halaman pesan makanan */
+  #order {
+    background-color: #f5f5f5; /* Sesuaikan dengan warna latar belakang yang Anda inginkan */
+    text-align: center;
+    padding: 20px 0;
+  }
+  
+  h2 {
+    color: #333; /* Sesuaikan dengan warna teks judul yang Anda inginkan */
+  }
+  
+  .form-group {
+    margin: 10px 0;
+  }
+  
+  .form-group label {
+    display: block;
+    font-weight: bold;
+    color: #333; /* Sesuaikan dengan warna label yang Anda inginkan */
+  }
+  
+  .form-group input,
+  .form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  .order-button {
+    background-color: #ff5733; /* Sesuaikan dengan warna tombol yang Anda inginkan */
+    color: #fff; /* Sesuaikan dengan warna teks tombol yang Anda inginkan */
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  /* CSS untuk footer */
+  footer {
+    background-color: #ff5733; /* Sesuaikan dengan warna latar belakang yang Anda inginkan */
+    color: #fff; /* Sesuaikan dengan warna teks yang Anda inginkan */
+    text-align: center;
+    padding: 10px 0;
+  }  
